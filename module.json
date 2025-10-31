@@ -1,0 +1,123 @@
+{
+  "id": "cosrl-escape-from-death-house",
+  "title": "Curse of Strahd: Reloaded | Arc A - Escape from Death House",
+  "manifestPlusVersion": "1.2.0",
+  "version": "1.0.1",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "description": "<p>The first Arc in DragnaCarta's Curse of Strahd: Reloaded</p>",
+  "authors": [
+    {
+      "name": "Hades",
+      "email": "hades@eidolonpublishing.com",
+      "url": "https://eidolonpublishing.com",
+      "discord": "hadesvo",
+      "patreon": "https://www.patreon.com/EidolonPublishing",
+      "flags": {}
+    }
+  ],
+  "flags": {
+    "canUpload": true
+  },
+  "packs": [
+    {
+      "name": "cosrl-arca-actors",
+      "label": "CoS:RL Arc A Actors",
+      "path": "packs/cosrl-arca-actors",
+      "type": "Actor",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cosrl-arca-adventure",
+      "label": "Curse of Strahd: Reloaded | Arc A - Escape from Death House",
+      "path": "packs/cosrl-arca-adventure",
+      "type": "Adventure",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cosrl-arca-items",
+      "label": "CoS:RL Arc A Items",
+      "path": "packs/cosrl-arca-items",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cosrl-arca-tables",
+      "label": "CoS:RL Arc A Tables",
+      "path": "packs/cosrl-arca-tables",
+      "type": "RollTable",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cosrl-arca-macros",
+      "label": "CoS:RL Arc A Macros",
+      "path": "packs/cosrl-arca-macros",
+      "type": "Macro",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cosrl-arca-scenes",
+      "label": "CoS:RL Arc A Scenes",
+      "path": "packs/cosrl-arca-scenes",
+      "type": "Scene",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cosrl-arca-journals",
+      "label": "CoS:RL Arc A Journals",
+      "path": "packs/cosrl-arca-journals",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "relationships": {
+    "requires": [
+      {
+        "id": "levels",
+        "type": "module",
+        "compatibility": {}
+      },
+      {
+        "id": "eidolon-utilities",
+        "manifest": "https://github.com/Eidolon-Publishing/eidolon-utilities/releases/latest/download/module.json",
+        "type": "module",
+        "compatibility": {
+          "minimum": "1.0.0",
+          "verified": "1.0.0"
+        }
+      }
+    ]
+  },
+  "url": "https://github.com/Eidolon-Publishing/cosrl-escape-from-death-house",
+  "manifest": "https://github.com/Eidolon-Publishing/cosrl-escape-from-death-house/releases/latest/download/module.json",
+  "download": "https://github.com/Eidolon-Publishing/cosrl-escape-from-death-house/releases/download/v1.0.1/cosrl-escape-from-death-house.zip"
+}
